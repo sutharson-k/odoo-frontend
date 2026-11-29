@@ -1,11 +1,26 @@
-<div align="center">
+# odoo-frontend
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+this is odoo front end
 
-  <h1>Built with AI Studio</h2>
+## Repository contents
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `README.md` — Project documentation
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Requirements
 
-</div>
+- Language / stack: see repository contents
+- Git
+
+## Getting started
+
+```bash
+git clone https://github.com/sutharson-k/odoo-frontend.git
+cd odoo-frontend
+# No dependency manifest detected
+```
+
+## Usage
+
+```bash
+# See the source files for the project entrypoint
+```
